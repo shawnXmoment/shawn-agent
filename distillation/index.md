@@ -25,8 +25,8 @@
 | Codex · Windows | — | — | 未核对 |
 | Claude Code · WSL | — | — | 未核对 |
 | Claude Code · Windows | — | — | 未核对 |
-| DSH · WSL | — | — | 未核对 |
-| DSH · Windows | — | — | 未核对 |
+| DSH · WSL | — | [R-20261224-01](reports/R-20261224-01.md) | 常规目录未找到独立会话库，未推进。 |
+| DSH · Windows | `2026-12-24T17:44:03+08:00` | [R-20261224-01](reports/R-20261224-01.md) | 已回溯现存 34 份会话文本，含 Windows 保存的 WSL 工作区会话。未分析附件内容。 |
 | OpenCode · WSL | — | — | 未核对 |
 | OpenCode · Windows | — | — | 未核对 |
 | 授权的项目工作记录 | — | — | 按实际记录集合拆分，使用匿名代号 |

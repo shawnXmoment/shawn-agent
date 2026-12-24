@@ -1,8 +1,19 @@
 .DS_Store
 Thumbs.db
-*.bundle
 *.bak
 .codex/
+
+# 本机部署记录和离线迁移包
+shawn-agent-root.txt
+shawn-agent-backups/
+.shawn-agent-*.tmp
+*.bundle
+/shawn-agent.zip
+/shawn-agent-*.zip
+
+# 原始会话和蒸馏临时文件，保留脱敏后的 Markdown 报告
 distillation/.candidates.lock/
-distillation/.shawn-agent-*.tmp
 distillation/local/
+distillation/raw/
+distillation/**/*.jsonl
+distillation/**/*.jsonl.zstd
