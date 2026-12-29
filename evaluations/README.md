@@ -4,10 +4,11 @@
 
 | 工作流程 | 验收情境 |
 | --- | --- |
+| [全局指令](../AGENTS.md) | [提交文案与执行授权](instructions.md) |
 | [shawn-debug](../skills/shawn-debug/SKILL.md) | [任务串扰、状态写入与读取](debug.md) |
-| [shawn-technical-decision](../skills/shawn-technical-decision/SKILL.md) | [缓冲容量、同值事件与重传](decision.md) |
+| [shawn-technical-decision](../skills/shawn-technical-decision/SKILL.md) | [缓冲容量、同值事件与重传、协议设计](decision.md) |
 | [shawn-review](../skills/shawn-review/SKILL.md) | [取消竞态、修订后复审](review.md) |
-| [shawn-experiment](../skills/shawn-experiment/SKILL.md) | [测量归因、分阶段验收](experiment.md) |
+| [shawn-experiment](../skills/shawn-experiment/SKILL.md) | [测量归因、分阶段验收、重复操作与接管](experiment.md) |
 | [shawn-explain](../skills/shawn-explain/SKILL.md) | [各轴单位](explain.md) |
 | [shawn-retrospective](../skills/shawn-retrospective/SKILL.md) | [结果与口径](retrospective.md) |
 | [shawn-distill](../skills/shawn-distill/SKILL.md) | [记录、去重和审核](distill.md) |
