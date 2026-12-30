@@ -4,6 +4,7 @@
 
 - 采纳[工作流程 C-cc8b112b](distillation/decisions.md)。全局指令增加适用条件和入口，在 [shawn-experiment](skills/shawn-experiment/SKILL.md#跨仓软硬件开发与验收) 中明确各仓基线、分段开发、自主验证、人工配合、故障复测和最终版本核对。
 - 新增[跨仓验收题](evaluations/experiment.md#跨仓软硬件开发与验收)，覆盖依赖不一致、实机配合、版本变化后复验和仅做计划的边界。Windows 与 WSL 隔离安装测试均通过。
+- Windows 与 WSL 已成对部署。两端仅更新全局指令与 shawn-experiment，入口、文件内容和回滚备份均核对通过。当前 Codex 会话已收到新指令，其他客户端加载及新会话实际行为待复测。
 
 ## 2026-12-29 · 明确提交授权、设备接管与协议设计边界
 
