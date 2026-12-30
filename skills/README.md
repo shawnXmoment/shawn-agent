@@ -8,6 +8,7 @@
 | 应该在哪一层解决，投入是否值得 | [shawn-technical-decision](shawn-technical-decision/SKILL.md) | 约束、量化比较、推荐、改变推荐的条件 |
 | 协议需要哪些机制 | [shawn-technical-decision](shawn-technical-decision/SKILL.md) | 当前项目需要的保障、可省的设计和简明风险清单 |
 | 这个改动或 review 意见成立吗 | [shawn-review](shawn-review/SKILL.md) | 可达的触发路径、影响、责任归属、最小修正和回归场景 |
+| 跨仓软硬件需求如何分段开发、联调和交付 | [shawn-experiment](shawn-experiment/SKILL.md#跨仓软硬件开发与验收) | 版本基线、分层验证、人工配合步骤与最终配套版本的复验结果 |
 | 怎样区分原因或证明达标 | [shawn-experiment](shawn-experiment/SKILL.md) | 测量链、对照、指标、判据与无法辨识的量 |
 | 如何反复操作设备或界面 | [shawn-experiment](shawn-experiment/SKILL.md) | 可单独执行的步骤、报错处理和人工接管后的恢复条件 |
 | 为什么这样运行或算出这个值 | [shawn-explain](shawn-explain/SKILL.md) | 可手算的例子、关键关系和实际实现之间的对应 |
