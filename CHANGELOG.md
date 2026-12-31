@@ -1,5 +1,11 @@
 # 个人 Agent 配置变更记录
 
+## 2026-12-31 · 需求方案制定与预验证
+
+- 采纳[工作流程 C-62475eba](distillation/decisions.md)。全局指令增加技术选型入口，在 [shawn-technical-decision](skills/shawn-technical-decision/SKILL.md#需求方案制定与预验证) 中明确开源调研、候选讨论、基础验证和方案确认的顺序。实验方法沿用 `shawn-experiment`。
+- 新增[选型验收题](evaluations/decision.md#需求方案制定与预验证)，覆盖性能与内存取舍、证据不足和仅做调研的边界。
+- Windows 与 WSL 的隔离安装测试通过。已成对部署并核对全局指令、技术决策 Skill、客户端入口及回滚备份。当前 Codex 会话已收到全局指令，新会话实际选用与行为待复测。
+
 ## 2026-12-30 · 跨仓软硬件开发与验收
 
 - 采纳[工作流程 C-cc8b112b](distillation/decisions.md)。全局指令增加适用条件和入口，在 [shawn-experiment](skills/shawn-experiment/SKILL.md#跨仓软硬件开发与验收) 中明确各仓基线、分段开发、自主验证、人工配合、故障复测和最终版本核对。

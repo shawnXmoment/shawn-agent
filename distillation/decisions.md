@@ -14,6 +14,7 @@
 | 2026-12-29T10:45:19+08:00 | C-07d7fb99 | 采纳 | 重复操作按返回状态分步执行，监测完成和报错。人工接管后先查已发生的动作，结果不明时不重复触发。 | [shawn-experiment](../skills/shawn-experiment/SKILL.md) | [验收题](../evaluations/experiment.md)已补，双端部署检查通过，自动选用与行为待复测 |
 | 2026-12-29T10:45:19+08:00 | C-fcf23d34 | 调整后采纳 | 采纳本次调整后的协议设计原则。按项目实际需要选取机制，避免冗余设计。简要列出剩余风险的触发条件和影响，告知用户并记录。 | [shawn-technical-decision](../skills/shawn-technical-decision/SKILL.md) | [验收题](../evaluations/decision.md)已补，双端部署检查通过，自动选用与行为待复测 |
 | 2026-12-30T21:21:28+08:00 | C-cc8b112b | 采纳 | 跨仓软硬件需求按依赖分段开发，先做自主验证，集中安排人工配合。修复后复测原场景、正常路径和恢复后的下一次操作，最终按配套版本核对交付证据。 | [全局指令](../AGENTS.md)、[shawn-experiment](../skills/shawn-experiment/SKILL.md#跨仓软硬件开发与验收) | [验收题](../evaluations/experiment.md#跨仓软硬件开发与验收)已补，Windows 与 WSL 隔离测试和成对部署检查通过。当前 Codex 已收到全局指令，新会话选用与行为待复测 |
+| 2026-12-31T10:56:55+08:00 | C-62475eba | 采纳 | 新需求涉及技术选型时，先调研开源先例并讨论候选，用基础验证的数据支持选择。方案确认后再按授权开发，交付版本单独验收。 | [全局指令](../AGENTS.md)、[shawn-technical-decision](../skills/shawn-technical-decision/SKILL.md#需求方案制定与预验证) | 已补[验收题](../evaluations/decision.md#需求方案制定与预验证)。双端隔离测试、部署与回读通过。当前 Codex 已收到全局指令，新会话实际选用与行为待复测 |
 
 ## 如何处理
 
