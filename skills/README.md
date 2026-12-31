@@ -45,10 +45,12 @@
 | 修复是否切断了故障链，原来的问题能否关闭 | [shawn-debug](shawn-debug/SKILL.md#修复与防复发) | 各环节修复效果、原入口复验、恢复能力、回归证据和残余风险 |
 | 已提测的功能是否满足交付条件 | [shawn-experiment](shawn-experiment/SKILL.md#联调验收与交付) | 验收矩阵、实际使用结果、故障复验、回归差异与有证据的交付建议 |
 | 跨仓软硬件需求如何分段开发、联调和交付 | [shawn-experiment](shawn-experiment/SKILL.md#跨仓软硬件开发与验收) | 版本基线、分层验证、人工配合步骤与最终配套版本的复验结果 |
-| 怎样区分原因或证明达标 | [shawn-experiment](shawn-experiment/SKILL.md) | 测量链、对照、指标、判据与无法辨识的量 |
+| 怎样区分原因或证明达标 | [shawn-experiment](shawn-experiment/SKILL.md#先确定判据再看结果) | 测量链、对照、指标、判据与无法辨识的量 |
+| 实验没看到效果，能排除原假设吗 | [shawn-experiment](shawn-experiment/SKILL.md#探索性实验与能力边界) | 指标能否反映目标、对照是否有效、已验证的范围和最小补测 |
 | 哪些规则可以合并，如何证明重构保持了行为 | [shawn-refactor](shawn-refactor/SKILL.md#建立行为基线) | 具体维护成本、特征测试、行为差分与下次修改的影响面 |
 | 如何迁移接口或删除旧实现 | [shawn-refactor](shawn-refactor/SKILL.md#迁移与清理) | 调用方与数据依赖、兼容和回退办法、删除依据与残留核查 |
 | 时间和资源花在哪里，怎样做可信的基准测试 | [shawn-performance](shawn-performance/SKILL.md#沿关键路径找瓶颈) | 代表负载、瓶颈证据、正确性对照和可复测的基线 |
+| 几项优化合起来能达到延迟目标吗 | [shawn-performance](shawn-performance/SKILL.md#多项优化能否叠加) | 单项和组合的关键路径、实测与估算的差别、还差多少 |
 | 提速或节省内存的方案值得保留吗 | [shawn-performance](shawn-performance/SKILL.md#决定是否保留) | 各负载的实际收益、波动、资源代价、适用范围和保留建议 |
 | 值不值得开发专用工具，已有命令是否够用 | [shawn-technical-decision](shawn-technical-decision/SKILL.md#比较能落地的路线) | 重复成本、出错影响、现有能力和维护负担 |
 | 把重复操作做成命令行、界面或供 Agent 调用的工具 | [shawn-tooling](shawn-tooling/SKILL.md#设计人和程序都能使用的入口) | 可运行的入口、最小示例、结果契约、异常与复验办法 |
@@ -60,10 +62,10 @@
 | 把本次开发与验证归档，如何在不同工作副本间查找 | [shawn-archive](shawn-archive/SKILL.md#何时记录) | 一项工作一个目录，能反查记录及证据，核验后只增量提交私有记录库本次文字 |
 | 这次技术取舍能留下什么经验 | [shawn-case](shawn-case/SKILL.md#从经历中提炼判断) | 当时的依据、被否决的选择、后续证据、适用条件和反例 |
 | 换个场景，旧经验还能用吗 | [shawn-case](shawn-case/SKILL.md#在新场景验证) | 可比先例、关键差异、可沿用或需调整的部分及最小验证 |
-| 如何写周报、OKR 或技术交接 | [shawn-retrospective](shawn-retrospective/SKILL.md#工作总结与交接) | 可核查的结果、贡献和差距，决策依赖与复验入口 |
+| 如何写或审查周报、研究小结、OKR 或技术交接 | [shawn-retrospective](shawn-retrospective/SKILL.md#工作总结与交接) | 可核查的结果、贡献和差距，容易误判的表述、改写建议与复验入口 |
 | 如何评价当时的取舍，为什么相似问题反复出现 | [shawn-retrospective](shawn-retrospective/SKILL.md#项目复盘与决策评价) | 当时可见的信号、可控原因、反证和下一次能改变的环节 |
 | 上次增加的检查值得继续吗 | [shawn-retrospective](shawn-retrospective/SKILL.md#流程改进与效果复查) | 小范围试行方案或复查结论，区分执行、效果和副作用 |
-| 哪项能力值得练习，能否独立处理相似任务 | [shawn-retrospective](shawn-retrospective/SKILL.md#个人成长与实践反馈) | 本人推理和支持条件、真实任务练习、换场景后的验证 |
+| 如何练习或带教，能否独立处理相似任务 | [shawn-retrospective](shawn-retrospective/SKILL.md#个人成长与实践反馈) | 本人推理和支持条件、实践边界与反馈时机、减少提示后的验证 |
 | Agent 给工作带来了什么变化 | [shawn-retrospective](shawn-retrospective/SKILL.md#ai-协作效果评估) | 对照任务的正确性、遗漏、人工介入、成本和退化，区分加载与实际效果 |
 | 如何让后续 Agent 延续已确认的做法 | [shawn-distill](shawn-distill/SKILL.md) | 脱敏候选、增量覆盖、供审核的最小改动与验收方法 |
 
@@ -92,6 +94,7 @@
 
 ## 联调与验收参考
 
+- [NIST 实验设计手册](https://www.itl.nist.gov/div898/handbook/pri/section3/pri3.htm)用于按问题选变量、水平和对照。[GOV.UK 的原型验证方法](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works)强调先用最小原型检验风险最高的假设。探索所得结论只覆盖实际验证的条件。
 - NASA《系统工程手册》的[需求验证矩阵](https://www.nasa.gov/reference/appendix-d-requirements-verification-matrix/)、[产品验证](https://www.nasa.gov/reference/5-3-product-verification/)与[产品确认](https://www.nasa.gov/reference/5-4-product-validation/)帮助区分规格符合性与实际使用效果。日常沿用已有场景关联证据，局部验收可用一行记录。
 - 《Software Engineering at Google》的 [Larger Testing](https://abseil.io/resources/swe-book/html/ch14.html) 用于选择需要保留的真实依赖和运行环境。[Zephyr Twister](https://docs.zephyrproject.org/latest/develop/twister/index.html#fixtures) 展示了测试如何匹配设备能力与工装。只借鉴匹配方法，沿用项目现有工具。
 - Google SRE 的[发布工程](https://sre.google/sre-book/release-engineering/)用于检查从源码、构建配置到可识别产物的追溯关系。版本变动时据此判断复验范围，是否发布另按授权决定。
@@ -117,6 +120,7 @@
 
 ## 性能与资源优化参考
 
+- [Prometheus 的直方图与摘要说明](https://prometheus.io/docs/practices/histograms/)解释了跨实例合并预计算分位数的局限。跨阶段计算总耗时还需要同一请求的时序关系，可用[多项收益对照题](../evaluations/performance.md#多项收益与剩余差距)复核。
 - Brendan Gregg 的[《Systems Performance》第二版](https://www.brendangregg.com/systems-performance-2nd-edition-book.html)与[性能分析方法](https://www.brendangregg.com/methodology.html)用于从负载特征、采样热点和离开 CPU 时的等待定位瓶颈。Cornell 的 [Amdahl 定律](https://cvw.cac.cornell.edu/parallel/efficiency/amdahls-law)用于估算固定工作量的加速上限，阶段重叠时还需核对关键路径。
 - [Google Benchmark 使用指南](https://google.github.io/benchmark/user_guide.html)提供预热、重复、交替测量与防止计算被优化掉的做法。借鉴方法即可，端到端收益还要计入真实调用方承担的初始化、等待和结果处理。
 - Google SRE 的[分布式系统监控](https://sre.google/sre-book/monitoring-distributed-systems/)用于检查成功与失败延迟、流量、错误和饱和程度，兼顾尾延迟。离线练习用 Python [tracemalloc](https://docs.python.org/3/library/tracemalloc.html)对照跟踪到的分配峰值，进程常驻内存和设备内存需分别测量。

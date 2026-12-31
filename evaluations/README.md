@@ -10,14 +10,14 @@
 | [shawn-design](../skills/shawn-design/SKILL.md) | [模块与快照、接口契约、异步时序、生命周期、迁移回退、设计评审与工作流衔接](design.md) |
 | [shawn-implement](../skills/shawn-implement/SKILL.md) | [接口与依赖、异步搜索、分段计费、隔离编程题、测试有效性和提测交接](implement.md) |
 | [shawn-review](../skills/shawn-review/SKILL.md) | [隔离 Git 评审、回归归因、需求变化与误报](review.md#隔离-git-评审) · [架构、资源预算、证据缺口、取消竞态与复审](review.md#架构性能与证据) |
-| [shawn-experiment](../skills/shawn-experiment/SKILL.md) | [离线联调与复验、版本与回归、交付判断、环境交还](experiment.md#联调验收与交付) · [跨仓软硬件开发与验收、测量归因、分阶段验收、重复操作与接管](experiment.md#跨仓软硬件开发与验收) |
+| [shawn-experiment](../skills/shawn-experiment/SKILL.md) | [离线联调与复验、版本与回归、交付判断、环境交还](experiment.md#联调验收与交付) · [跨仓软硬件开发与验收、测量归因、分阶段验收、重复操作与接管](experiment.md#跨仓软硬件开发与验收) · [预警指标](experiment.md#命中事件与提前预警)与[实验反证](experiment.md#有效反例与无法判读的实验) |
 | [shawn-refactor](../skills/shawn-refactor/SKILL.md) | [规则归属、行为保持、迁移与清理](refactor.md) · [运费规则重构实操](refactor.md#运费规则重构实操) |
-| [shawn-performance](../skills/shawn-performance/SKILL.md) | [瓶颈、基准有效性、负载变化、内存与尾延迟](performance.md) · [批量查询优化实操](performance.md#批量查询优化实操) |
+| [shawn-performance](../skills/shawn-performance/SKILL.md) | [瓶颈、基准有效性、负载变化、内存与尾延迟](performance.md) · [多项收益与剩余差距](performance.md#多项收益与剩余差距) · [批量查询优化实操](performance.md#批量查询优化实操) |
 | [shawn-tooling](../skills/shawn-tooling/SKILL.md) | [工具选型、数据与操作可信度、失败恢复](tooling.md) · [批量转换实操](tooling.md#批量转换实操) · [任务自动化实操](tooling.md#任务自动化实操) |
 | [shawn-explain](../skills/shawn-explain/SKILL.md) | [单位、推导、源码、时序、图示和文档选择](explain.md) |
 | [shawn-archive](../skills/shawn-archive/SKILL.md) | [私有项目定位、历史检索、证据迁移、归档与授权边界](archive.md) |
 | [shawn-case](../skills/shawn-case/SKILL.md) | [证据、反例、修正与收录](case.md) · [提炼实操](case.md#提炼实操) · [迁移实操](case.md#迁移实操) |
-| [shawn-retrospective](../skills/shawn-retrospective/SKILL.md) | [贡献、决策、复查与协作对照](retrospective.md) · [工程复盘](retrospective.md#工程复盘实操) · [流程改进](retrospective.md#流程改进实操) · [个人成长](retrospective.md#个人成长实操) |
+| [shawn-retrospective](../skills/shawn-retrospective/SKILL.md) | [贡献、决策、复查与协作对照](retrospective.md) · [周报审查](retrospective.md#审查周报与改写) · [带教](retrospective.md#带教与独立完成) · [工程复盘](retrospective.md#工程复盘实操) · [流程改进](retrospective.md#流程改进实操) · [个人成长](retrospective.md#个人成长实操) |
 | [shawn-distill](../skills/shawn-distill/SKILL.md) | [记录、去重和审核](distill.md) |
 
 复测时记录客户端、环境、配置版本、是否自然触发、是否显式触发、通过或未通过的检查点。未执行填“未测”。与上次结果对照，检查改进是否引入新的误触发。在获准变更的前后，优先复测相关题和相邻流程的反例。
