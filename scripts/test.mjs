@@ -80,7 +80,7 @@ function testCandidates() {
 
 try {
   mkdirSync(dirname(installer));
-  for (const script of ['install.mjs', 'files.mjs', 'skills.mjs', 'candidate.mjs']) {
+  for (const script of ['install.mjs', 'files.mjs', 'skills.mjs', 'candidate.mjs', 'records.mjs', 'records-git.mjs']) {
     copyFileSync(new URL(script, import.meta.url), join(root, 'scripts', script));
   }
   const probe = spawnSync(process.execPath, ['-p', "require('node:os').homedir()"], { env, encoding: 'utf8' });
@@ -95,6 +95,17 @@ try {
   const header = read(new URL('../distillation/candidates.md', import.meta.url)).split(/^\| C-/m)[0];
   writeFileSync(candidates, header);
   testCandidates();
+  mkdirSync(join(root, 'cases'));
+  writeFileSync(join(root, 'cases', 'README.md'), '案例索引');
+  cpSync(new URL('../templates/', import.meta.url), join(root, 'templates'), { recursive: true });
+  const recordsGit = join(root, 'scripts', 'records-git.mjs');
+  renameSync(recordsGit, recordsGit + '.saved');
+  run(2, 'check');
+  renameSync(recordsGit + '.saved', recordsGit);
+  const template = join(root, 'templates', 'record.md');
+  renameSync(template, template + '.saved');
+  run(2, 'check');
+  renameSync(template + '.saved', template);
   if (process.platform !== 'win32') {
     const linked = join(root, 'linked records');
     renameSync(records, linked);

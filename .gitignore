@@ -5,6 +5,9 @@ Thumbs.db
 
 # 本机部署记录和离线迁移包
 shawn-agent-root.txt
+shawn-records-root.txt
+workspaces.local.json
+/shawn-records/
 shawn-agent-backups/
 .shawn-agent-*.tmp
 *.bundle

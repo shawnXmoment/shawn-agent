@@ -9,12 +9,14 @@
 | 2026-12-24T17:55:40+08:00 | C-9cba3e6b | 采纳 | 多轮复审交代旧问题去向和新增回归，说明改判依据。首次评审不加历史负担。 | [shawn-review](../skills/shawn-review/SKILL.md) | [验收题](../evaluations/review.md)已补，双端部署检查通过，行为待复测 |
 | 2026-12-24T17:55:40+08:00 | C-436e0f02 | 采纳 | 各阶段分别报告验收结果和观测异常，未确认的阈值不用于判定。 | [shawn-experiment](../skills/shawn-experiment/SKILL.md) | [验收题](../evaluations/experiment.md)已补，双端部署检查通过，行为待复测 |
 | 2026-12-24T17:55:40+08:00 | C-df5640b1 | 延后 | 排期图偏好来自同一份计划的多次修订。下次独立排期任务再核对跨阶段并行的展示需求。 | 保留候选 | 未改规则 |
+| 2026-12-24T21:02:33+08:00 | C-f0107973 | 采纳 | 用户明确表示各类工作都希望参考已有经验。要求先查本项目先例，再按任务选择外部来源，核实前提和当前约束，并说明实际证据范围。 | [AGENTS.md](../AGENTS.md)、[shawn.md](../shawn.md)、[shawn-technical-decision](../skills/shawn-technical-decision/SKILL.md) | [验收题](../evaluations/decision.md)已补，Windows 与 WSL 部署检查通过，行为待复测 |
 | 2026-12-29T10:39:09+08:00 | C-fcf23d34 | 调整（仅记录） | 仅适用于协议设计。按当前项目的实际交互、已有保障和可靠性要求选取必要机制，避免为假设场景增加冗余字段或流程。将剩余风险逐条简述为触发条件和影响，告知用户并记入项目记录即可。 | 保留原编号，待审 | 未改正式规则，未部署 |
 | 2026-12-29T10:45:19+08:00 | C-731142a9 | 采纳 | 生成提交信息或合并请求文案时不改变仓库状态。数量词和之前的代码修改授权不扩大执行范围。 | [全局指令](../AGENTS.md) | [验收题](../evaluations/instructions.md)已补，双端部署检查通过，当前 Codex 已收到指令，行为待复测 |
 | 2026-12-29T10:45:19+08:00 | C-07d7fb99 | 采纳 | 重复操作按返回状态分步执行，监测完成和报错。人工接管后先查已发生的动作，结果不明时不重复触发。 | [shawn-experiment](../skills/shawn-experiment/SKILL.md) | [验收题](../evaluations/experiment.md)已补，双端部署检查通过，自动选用与行为待复测 |
 | 2026-12-29T10:45:19+08:00 | C-fcf23d34 | 调整后采纳 | 采纳本次调整后的协议设计原则。按项目实际需要选取机制，避免冗余设计。简要列出剩余风险的触发条件和影响，告知用户并记录。 | [shawn-technical-decision](../skills/shawn-technical-decision/SKILL.md) | [验收题](../evaluations/decision.md)已补，双端部署检查通过，自动选用与行为待复测 |
 | 2026-12-30T21:21:28+08:00 | C-cc8b112b | 采纳 | 跨仓软硬件需求按依赖分段开发，先做自主验证，集中安排人工配合。修复后复测原场景、正常路径和恢复后的下一次操作，最终按配套版本核对交付证据。 | [全局指令](../AGENTS.md)、[shawn-experiment](../skills/shawn-experiment/SKILL.md#跨仓软硬件开发与验收) | [验收题](../evaluations/experiment.md#跨仓软硬件开发与验收)已补，Windows 与 WSL 隔离测试和成对部署检查通过。当前 Codex 已收到全局指令，新会话选用与行为待复测 |
 | 2026-12-31T10:56:55+08:00 | C-62475eba | 采纳 | 新需求涉及技术选型时，先调研开源先例并讨论候选，用基础验证的数据支持选择。方案确认后再按授权开发，交付版本单独验收。 | [全局指令](../AGENTS.md)、[shawn-technical-decision](../skills/shawn-technical-decision/SKILL.md#需求方案制定与预验证) | 已补[验收题](../evaluations/decision.md#需求方案制定与预验证)。双端隔离测试、部署与回读通过。当前 Codex 已收到全局指令，新会话实际选用与行为待复测 |
+| 2026-12-31T15:00:15+08:00 | C-804f1ce9 | 采纳 | 受启动方式或权限影响时，测试进程通过只能证明该入口。经原操作路径从实际生效处回读，区分即时生效、持久保存和用户确认。缺少原环境时明示未验证。 | [shawn-debug](../skills/shawn-debug/SKILL.md#修复与防复发) | 已补[原入口反例](../evaluations/debug.md#从用户实际入口验证修复)。只更新仓库，待统一部署和新会话复测 |
 
 ## 如何处理
 

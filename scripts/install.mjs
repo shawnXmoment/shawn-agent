@@ -54,7 +54,14 @@ function latest() {
 }
 
 // Older backups have no Repository entry. Keep the original paths schema intact.
-function planRepository(last, enabled, rollback) {
+function planRepository(last, skills, rollback) {
+  const dependencies = new Map([
+    ['Skill/shawn-distill', ['distillation/index.md', 'distillation/candidates.md', 'scripts/candidate.mjs']],
+    ['Skill/shawn-case', ['cases/README.md']],
+    ['Skill/shawn-archive', ['scripts/records.mjs', 'scripts/records-git.mjs', 'templates/record.md', 'templates/project.md']],
+  ]);
+  const files = skills.flatMap(entry => entry.after ? dependencies.get(entry.name) ?? [] : []);
+  const enabled = files.length > 0;
   const previous = last?.entries.Repository;
   if (!previous && (rollback || !enabled)) return [];
   const path = join(sharedDir, 'shawn-agent-root.txt');
@@ -62,10 +69,12 @@ function planRepository(last, enabled, rollback) {
   if (!equal(before, previous?.after ?? null)) {
     throw new Error(`Existing or locally edited repository location: ${path}`);
   }
-  if (enabled && !rollback) {
-    if (!lstatSync(join(root, 'distillation')).isDirectory()) throw new Error('Expected a real distillation directory.');
-    for (const item of ['distillation/index.md', 'distillation/candidates.md', 'scripts/candidate.mjs']) {
-      if (!lstatSync(join(root, item)).isFile()) throw new Error(`Missing distillation file: ${item}`);
+  if (!rollback) {
+    for (const item of files) {
+      const asset = join(root, item);
+      if (!lstatSync(dirname(asset)).isDirectory() || !lstatSync(asset).isFile()) {
+        throw new Error(`Expected a regular repository file: ${item}`);
+      }
     }
   }
   const after = rollback ? previous.before : enabled ? file(root + '\n') : null;
@@ -94,8 +103,7 @@ function plan(last, desired, rollback, replace) {
     return { name, path, before, after, expected: name === 'Claude' ? reference : desired };
   });
   const skills = planSkills(root, sharedDir, claude, last, rollback);
-  const enabled = skills.some(entry => entry.name === 'Skill/shawn-distill' && entry.after);
-  return instructions.concat(skills, planRepository(last, enabled, rollback));
+  return instructions.concat(skills, planRepository(last, skills, rollback));
 }
 
 function save(entries, last, pair) {
